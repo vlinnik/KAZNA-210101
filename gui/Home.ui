@@ -1,0 +1,3172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <author>Линник Василий Васильевич</author>
+ <class>Home</class>
+ <widget class="QMainWindow" name="Home">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1002</width>
+    <height>858</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>АСУ БСУ v.6.0 (ETALON-171008)</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <property name="unifiedTitleAndToolBarOnMac">
+   <bool>true</bool>
+  </property>
+  <property name="style" stdset="0">
+   <string notr="true">target</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <property name="leftMargin">
+     <number>2</number>
+    </property>
+    <property name="topMargin">
+     <number>2</number>
+    </property>
+    <property name="rightMargin">
+     <number>2</number>
+    </property>
+    <property name="bottomMargin">
+     <number>2</number>
+    </property>
+    <item row="0" column="0">
+     <widget class="QScrollArea" name="scrollArea">
+      <property name="minimumSize">
+       <size>
+        <width>998</width>
+        <height>772</height>
+       </size>
+      </property>
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="contents">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>996</width>
+         <height>817</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QGroupBox[style=&quot;dark&quot;]
+{
+	background-color: rgba(0,0,0,80);
+	color: gray;
+}
+QGroupBox[style=&quot;dark&quot;] QLabel
+{
+	color: lightGray;
+}
+
+#contents
+{
+	background-color: qlineargradient(spread:pad, x1:0, y1:1, x2:0, y2:0, stop:0 rgba(76, 76, 76, 255), stop:1 rgba(128, 128, 128, 255));
+}
+QAbstractButton
+{
+	border: 1px solid gray;
+	border-radius: 5px;
+	color: white;
+}
+QAbstractButton:hover,QAbstractButton::hover
+{
+	background: rgba(179, 179, 179, 128);
+}
+QAbstractButton:pressed,QAbstractButton:checked
+{
+	background: rgba(0, 179, 0, 128);
+}
+QCheckBox
+{
+	font-family: &quot;Arial Narrow&quot;;
+}
+QGroupBox
+{
+	border-radius: 4px;
+	border: 1px solid red;
+	background-color: rgba(255, 255, 255, 191);
+	font-size: 7pt;
+	font-weight: bold;
+	margin-top: 1ex;
+}
+QGroupBox QLineEdit:read-Only
+{
+	border: none;
+	background: transparent;
+}
+QGroupBox::title
+{
+	subcontrol-position: top center;
+	subcontrol-origin: padding;
+}
+QLabel
+{
+	font-family: &quot;Arial Narrow&quot;;
+}
+QLabel[style=&quot;mass&quot;]
+{
+	font-weight: bold;
+	font-size: 20pt;
+	color: qlineargradient(spread:repeat, x1:0, y1:1, x2:1, y2:1, stop:0 rgba(140, 0, 0, 255), stop:1 rgba(0, 116, 29, 255));
+}
+QLabel[style=&quot;target&quot;]
+{
+	font-size: 18pt;
+	font-weight: bold;
+	color: qlineargradient(spread:pad, x1:0, y1:1, x2:0, y2:0, stop:0 rgba(0, 0, 0, 255), stop:0.467662 rgba(0, 0, 0, 255), stop:0.472637 rgba(0, 150, 0, 255), stop:0.749 rgba(0, 150, 0, 255), stop:0.751 rgba(0, 0, 150, 255), stop:1 rgba(64, 0, 150, 255));
+}
+QLabel[style=&quot;llevel&quot;]
+{
+	border: 1px solid red;
+	border-radius: 4px;
+	background-color: rgba(255,0,0,100);
+	padding: 4px;
+	color: white;
+	font-weight: bold;
+}
+QLabel[style=&quot;hlevel&quot;]
+{
+	border: 1px solid green;
+	border-radius: 4px;
+	background-color: rgba(0,255,0,100);
+	padding: 4px;
+	color: white;
+	font-weight: bold;
+}
+QLabel[style=&quot;status&quot;]
+{
+	color: qlineargradient(spread:pad, x1:0, y1:1, x2:0, y2:0, stop:0 rgba(50, 50, 50, 255), stop:0.499 rgba(53, 53, 53, 255), stop:0.501 rgba(39, 39, 39, 255), stop:1 rgba(0, 180, 0, 255));
+}
+QWidget[style=&quot;h1&quot;]
+{
+	font-size: 18pt;
+}
+QLabel:enabled[style=&quot;alarm&quot;]
+{
+	border: 1px solid red;
+	border-radius: 4px;
+	background-color: rgba(255,0,0,100);
+	padding: 4px;
+	color: white;
+	font-weight: bold;
+}
+QLabel:disabled[style=&quot;alarm&quot;]
+{
+	border: 1px solid gray;
+	border-radius: 4px;
+	background-color: rgba(0,0,0,100);
+	padding: 4px;
+	color: darkGray;
+	font-weight: bold;
+}
+</string>
+       </property>
+       <widget class="QFrame" name="frame">
+        <property name="geometry">
+         <rect>
+          <x>484</x>
+          <y>20</y>
+          <width>121</width>
+          <height>471</height>
+         </rect>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Raised</enum>
+        </property>
+        <widget class="AnimatedLabel" name="container_1">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>120</y>
+           <width>106</width>
+           <height>50</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/auger-on.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/auger-off.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>30</number>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="dosator_1">
+         <property name="geometry">
+          <rect>
+           <x>8</x>
+           <y>213</y>
+           <width>113</width>
+           <height>238</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/cement-dosator-close-s.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/cement-dosator-open-s.png</string>
+          </url>
+         </property>
+         <property name="speed">
+          <number>10</number>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="unload_1">
+         <property name="geometry">
+          <rect>
+           <x>48</x>
+           <y>283</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="toolTip">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ручное управление затворами&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed,:checked
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="open_1">
+         <property name="geometry">
+          <rect>
+           <x>40</x>
+           <y>170</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="manual" stdset="0">
+          <bool>false</bool>
+         </property>
+        </widget>
+        <widget class="QGroupBox" name="cement_dosator_panel_1">
+         <property name="geometry">
+          <rect>
+           <x>8</x>
+           <y>223</y>
+           <width>111</width>
+           <height>51</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel
+{
+	font-size: 18pt;
+	font-weight: bold;
+}</string>
+         </property>
+         <property name="title">
+          <string>ЦЕМЕНТ</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_3">
+          <property name="leftMargin">
+           <number>5</number>
+          </property>
+          <property name="topMargin">
+           <number>5</number>
+          </property>
+          <property name="rightMargin">
+           <number>5</number>
+          </property>
+          <property name="bottomMargin">
+           <number>5</number>
+          </property>
+          <property name="spacing">
+           <number>5</number>
+          </property>
+          <item row="1" column="0">
+           <widget class="Value" name="mass_1">
+            <property name="text">
+             <string>0000</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="format">
+             <string>%04.lf</string>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">mass</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="AnimatedLabel" name="rain_1">
+         <property name="geometry">
+          <rect>
+           <x>50</x>
+           <y>383</y>
+           <width>30</width>
+           <height>33</height>
+          </rect>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/fillers-rain-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>50</number>
+         </property>
+         <property name="active">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QGroupBox" name="cpanel_1">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>20</y>
+           <width>121</width>
+           <height>92</height>
+          </rect>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>132</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="title">
+          <string>СИЛОС-1</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_11">
+          <property name="leftMargin">
+           <number>5</number>
+          </property>
+          <property name="rightMargin">
+           <number>5</number>
+          </property>
+          <property name="bottomMargin">
+           <number>5</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="QLabel" name="component_1">
+            <property name="text">
+             <string>компонент</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">component</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="Value" name="target_1">
+            <property name="text">
+             <string>0000</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="format">
+             <string>%04.0lf</string>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">target</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout_2">
+            <item>
+             <widget class="Value" name="error_1">
+              <property name="text">
+               <string>+0000 кг</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%+05.0lf кг</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">hint</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="Value" name="q_1">
+              <property name="text">
+               <string>0000 кг</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%04.0lf кг</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">hint</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QToolButton" name="vibrator_9">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>120</y>
+           <width>31</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>...</string>
+         </property>
+         <property name="icon">
+          <iconset resource="resources.qrc">
+           <normaloff>:/images/power.png</normaloff>:/images/power.png</iconset>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>24</width>
+           <height>24</height>
+          </size>
+         </property>
+         <property name="autoRepeat">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </widget>
+       <widget class="QFrame" name="frame_3">
+        <property name="geometry">
+         <rect>
+          <x>650</x>
+          <y>510</y>
+          <width>291</width>
+          <height>251</height>
+         </rect>
+        </property>
+        <widget class="AnimatedLabel" name="mixer_1">
+         <property name="geometry">
+          <rect>
+           <x>40</x>
+           <y>0</y>
+           <width>247</width>
+           <height>175</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/mixer-on.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/mixer-off.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>30</number>
+         </property>
+        </widget>
+        <widget class="QGroupBox" name="groupBox_2">
+         <property name="geometry">
+          <rect>
+           <x>90</x>
+           <y>170</y>
+           <width>157</width>
+           <height>73</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QGroupBox
+{
+	margin-top: 2ex;
+	color: white;
+	font-weight: bold;
+	font-size: 10pt;
+	background: none;
+}
+QGroupBox::title 
+{
+     subcontrol-origin: margin;
+     subcontrol-position: top center; /* position at the top center */
+     padding: 0 3px;
+ }
+QToolButton
+{
+	border: 1px solid gray;
+}
+QToolButton::checked
+{
+	background: green;
+}</string>
+         </property>
+         <property name="title">
+          <string>управление затвором</string>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <item>
+           <widget class="QToolButton" name="mixer_open_1">
+            <property name="cursor">
+             <cursorShape>PointingHandCursor</cursorShape>
+            </property>
+            <property name="text">
+             <string>Открыть</string>
+            </property>
+            <property name="icon">
+             <iconset resource="resources.qrc">
+              <normaloff>:/images/movedown.png</normaloff>:/images/movedown.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>32</width>
+              <height>32</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QToolButton" name="lock_1">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="toolTip">
+             <string>блокировать затвор смесителя</string>
+            </property>
+            <property name="text">
+             <string>...</string>
+            </property>
+            <property name="icon">
+             <iconset resource="resources.qrc">
+              <normaloff>:/images/unlocked.png</normaloff>
+              <normalon>:/images/locked.png</normalon>:/images/unlocked.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>32</width>
+              <height>32</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QToolButton" name="manual_1">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="toolTip">
+             <string>блокировать затвор смесителя</string>
+            </property>
+            <property name="text">
+             <string>...</string>
+            </property>
+            <property name="icon">
+             <iconset resource="resources.qrc">
+              <normaloff>:/images/wheel.png</normaloff>:/images/wheel.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>32</width>
+              <height>32</height>
+             </size>
+            </property>
+            <property name="checkable">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="AnimatedLabel" name="gate_1">
+         <property name="geometry">
+          <rect>
+           <x>-2</x>
+           <y>100</y>
+           <width>120</width>
+           <height>137</height>
+          </rect>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/mixer-gate-close.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/mixer-gate-open.png</string>
+          </url>
+         </property>
+         <property name="speed">
+          <number>30</number>
+         </property>
+        </widget>
+        <widget class="Status" name="status_1">
+         <property name="geometry">
+          <rect>
+           <x>100</x>
+           <y>50</y>
+           <width>131</width>
+           <height>51</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel
+{
+	border: 1px solid red;
+	border-radius: 4px;
+	color: white;
+	background-color: rgba(0,0,0,80);
+}
+</string>
+         </property>
+         <property name="text">
+          <string>состояние</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+         <property name="states">
+          <stringlist>
+           <string>свободна</string>
+           <string>блокировка</string>
+           <string>ожидает</string>
+           <string>перемешивание</string>
+           <string>выгрузка</string>
+           <string>загрузка</string>
+          </stringlist>
+         </property>
+         <property name="style" stdset="0">
+          <string notr="true">status</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_10">
+         <property name="geometry">
+          <rect>
+           <x>180</x>
+           <y>50</y>
+           <width>51</width>
+           <height>16</height>
+          </rect>
+         </property>
+         <property name="palette">
+          <palette>
+           <active>
+            <colorrole role="WindowText">
+             <brush brushstyle="SolidPattern">
+              <color alpha="255">
+               <red>255</red>
+               <green>255</green>
+               <blue>255</blue>
+              </color>
+             </brush>
+            </colorrole>
+           </active>
+           <inactive>
+            <colorrole role="WindowText">
+             <brush brushstyle="SolidPattern">
+              <color alpha="255">
+               <red>255</red>
+               <green>255</green>
+               <blue>255</blue>
+              </color>
+             </brush>
+            </colorrole>
+           </inactive>
+           <disabled>
+            <colorrole role="WindowText">
+             <brush brushstyle="SolidPattern">
+              <color alpha="255">
+               <red>69</red>
+               <green>69</green>
+               <blue>69</blue>
+              </color>
+             </brush>
+            </colorrole>
+           </disabled>
+          </palette>
+         </property>
+         <property name="text">
+          <string>замес</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="lineEdit">
+         <property name="geometry">
+          <rect>
+           <x>210</x>
+           <y>10</y>
+           <width>81</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">border: 2px solid red;
+border-radius: 4px;</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+         <property name="placeholderText">
+          <string>вода</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label">
+         <property name="geometry">
+          <rect>
+           <x>72</x>
+           <y>110</y>
+           <width>22</width>
+           <height>22</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="pixmap">
+          <pixmap resource="resources.qrc">:/images/red-led.png</pixmap>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_2">
+         <property name="geometry">
+          <rect>
+           <x>183</x>
+           <y>105</y>
+           <width>98</width>
+           <height>30</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel
+{
+	
+	color: rgba(230, 230, 230, 186);
+	font: 24pt &quot;Impact&quot;;
+}</string>
+         </property>
+         <property name="text">
+          <string>255</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_5">
+         <property name="geometry">
+          <rect>
+           <x>102</x>
+           <y>110</y>
+           <width>22</width>
+           <height>22</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="pixmap">
+          <pixmap resource="resources.qrc">:/images/green-led.png</pixmap>
+         </property>
+        </widget>
+        <zorder>gate_1</zorder>
+        <zorder>mixer_1</zorder>
+        <zorder>label_2</zorder>
+        <zorder>groupBox_2</zorder>
+        <zorder>status_1</zorder>
+        <zorder>label_10</zorder>
+        <zorder>lineEdit</zorder>
+        <zorder>label_5</zorder>
+        <zorder>label</zorder>
+       </widget>
+       <widget class="QFrame" name="frame_6">
+        <property name="geometry">
+         <rect>
+          <x>40</x>
+          <y>380</y>
+          <width>156</width>
+          <height>223</height>
+         </rect>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Raised</enum>
+        </property>
+        <widget class="QToolButton" name="open_5">
+         <property name="geometry">
+          <rect>
+           <x>35</x>
+           <y>134</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="toolTip">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ручное управление затворами&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="manual" stdset="0">
+          <bool>false</bool>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="container_5">
+         <property name="geometry">
+          <rect>
+           <x>5</x>
+           <y>71</y>
+           <width>73</width>
+           <height>126</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/fillers-container-left-close-s.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/fillers-container-left-open-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>false</bool>
+         </property>
+         <property name="speed">
+          <number>10</number>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="rain_2">
+         <property name="geometry">
+          <rect>
+           <x>40</x>
+           <y>190</y>
+           <width>30</width>
+           <height>33</height>
+          </rect>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/fillers-rain-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>50</number>
+         </property>
+         <property name="active">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="container_6">
+         <property name="geometry">
+          <rect>
+           <x>78</x>
+           <y>71</y>
+           <width>73</width>
+           <height>126</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/fillers-container-right-close-s.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/fillers-container-right-open-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>false</bool>
+         </property>
+         <property name="speed">
+          <number>10</number>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="rain_4">
+         <property name="geometry">
+          <rect>
+           <x>85</x>
+           <y>189</y>
+           <width>30</width>
+           <height>33</height>
+          </rect>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/fillers-rain-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>50</number>
+         </property>
+         <property name="active">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="vibrator_1">
+         <property name="geometry">
+          <rect>
+           <x>37</x>
+           <y>100</y>
+           <width>31</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>...</string>
+         </property>
+         <property name="icon">
+          <iconset resource="resources.qrc">
+           <normaloff>:/images/power.png</normaloff>:/images/power.png</iconset>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>24</width>
+           <height>24</height>
+          </size>
+         </property>
+         <property name="autoRepeat">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="vibrator_2">
+         <property name="geometry">
+          <rect>
+           <x>87</x>
+           <y>98</y>
+           <width>31</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>...</string>
+         </property>
+         <property name="icon">
+          <iconset resource="resources.qrc">
+           <normaloff>:/images/power.png</normaloff>:/images/power.png</iconset>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>24</width>
+           <height>24</height>
+          </size>
+         </property>
+         <property name="autoRepeat">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="open_6">
+         <property name="geometry">
+          <rect>
+           <x>85</x>
+           <y>133</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="toolTip">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ручное управление затворами&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="manual" stdset="0">
+          <bool>false</bool>
+         </property>
+        </widget>
+        <zorder>container_5</zorder>
+        <zorder>rain_2</zorder>
+        <zorder>container_6</zorder>
+        <zorder>rain_4</zorder>
+        <zorder>vibrator_1</zorder>
+        <zorder>open_5</zorder>
+        <zorder>vibrator_2</zorder>
+        <zorder>open_6</zorder>
+       </widget>
+       <widget class="QFrame" name="frame_10">
+        <property name="geometry">
+         <rect>
+          <x>860</x>
+          <y>20</y>
+          <width>121</width>
+          <height>498</height>
+         </rect>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Raised</enum>
+        </property>
+        <widget class="QGroupBox" name="dosator_panel_6">
+         <property name="geometry">
+          <rect>
+           <x>2</x>
+           <y>223</y>
+           <width>111</width>
+           <height>51</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel
+{
+	font-size: 18pt;
+	font-weight: bold;
+}</string>
+         </property>
+         <property name="title">
+          <string>ВОДА</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_24">
+          <property name="leftMargin">
+           <number>5</number>
+          </property>
+          <property name="topMargin">
+           <number>5</number>
+          </property>
+          <property name="rightMargin">
+           <number>5</number>
+          </property>
+          <property name="bottomMargin">
+           <number>5</number>
+          </property>
+          <property name="spacing">
+           <number>5</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="Value" name="mass_2">
+            <property name="text">
+             <string>0000</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="format">
+             <string>%04.lf</string>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">mass</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="AnimatedLabel" name="dosator_2">
+         <property name="enabled">
+          <bool>true</bool>
+         </property>
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>217</y>
+           <width>121</width>
+           <height>171</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/water-dosator-close.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/water-dosator-open.png</string>
+          </url>
+         </property>
+         <property name="speed">
+          <number>10</number>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="unload_2">
+         <property name="geometry">
+          <rect>
+           <x>40</x>
+           <y>278</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="toolTip">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ручное управление выгрузкой&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed,:checked
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="open_2">
+         <property name="geometry">
+          <rect>
+           <x>40</x>
+           <y>170</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="manual" stdset="0">
+          <bool>false</bool>
+         </property>
+        </widget>
+        <widget class="QGroupBox" name="cpanel_10">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>20</y>
+           <width>121</width>
+           <height>91</height>
+          </rect>
+         </property>
+         <property name="title">
+          <string>БАК ВОДЫ</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_29">
+          <property name="leftMargin">
+           <number>5</number>
+          </property>
+          <property name="rightMargin">
+           <number>5</number>
+          </property>
+          <property name="bottomMargin">
+           <number>5</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="QLabel" name="component_2">
+            <property name="text">
+             <string>компонент</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">component</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="Value" name="target_2">
+            <property name="text">
+             <string>000.0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="format">
+             <string>%05.1lf</string>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">target</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout_4">
+            <item>
+             <widget class="Value" name="error_3">
+              <property name="text">
+               <string>+000.0 кг</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%+06.1lf кг</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">hint</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="Value" name="q_3">
+              <property name="text">
+               <string>000.0 кг</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%05.1lf кг</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">hint</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+        <widget class="AnimatedLabel" name="rain_5">
+         <property name="geometry">
+          <rect>
+           <x>44</x>
+           <y>383</y>
+           <width>32</width>
+           <height>95</height>
+          </rect>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/water-rain.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>50</number>
+         </property>
+         <property name="active">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="container_2">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>90</y>
+           <width>84</width>
+           <height>82</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/pump-on-s.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/pump-off-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>30</number>
+         </property>
+        </widget>
+        <zorder>container_2</zorder>
+        <zorder>rain_5</zorder>
+        <zorder>dosator_2</zorder>
+        <zorder>dosator_panel_6</zorder>
+        <zorder>unload_2</zorder>
+        <zorder>open_2</zorder>
+        <zorder>cpanel_10</zorder>
+       </widget>
+       <widget class="RTTrendWidget" name="trend">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>10</y>
+          <width>466</width>
+          <height>310</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">#trend
+{
+	background-image: url(:/images/trend-bg.png);
+}</string>
+        </property>
+        <property name="frameShape">
+         <enum>QFrame::StyledPanel</enum>
+        </property>
+        <widget class="Value" name="value_1">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>10</y>
+           <width>70</width>
+           <height>30</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel
+{
+	
+	color: rgba(230, 230, 230, 186);
+	font: 24pt &quot;Impact&quot;;
+}</string>
+         </property>
+         <property name="text">
+          <string>000</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+         <property name="format">
+          <string>%03.0lf</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="pressureLow">
+         <property name="geometry">
+          <rect>
+           <x>100</x>
+           <y>120</y>
+           <width>261</width>
+           <height>81</height>
+          </rect>
+         </property>
+         <property name="font">
+          <font>
+           <family>Arial Narrow</family>
+           <pointsize>20</pointsize>
+           <weight>75</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="text">
+          <string>ВКЛЮЧИ КОМПРЕССОР!</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="style" stdset="0">
+          <string notr="true">llevel</string>
+         </property>
+        </widget>
+        <zorder>pressureLow</zorder>
+        <zorder>value_1</zorder>
+       </widget>
+       <widget class="QGroupBox" name="dosator_panel_9">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>600</y>
+          <width>141</width>
+          <height>71</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QLabel
+{
+	font-size: 18pt;
+	font-weight: bold;
+}</string>
+        </property>
+        <property name="title">
+         <string>КОНВЕЙЕР</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_28">
+         <property name="leftMargin">
+          <number>5</number>
+         </property>
+         <property name="topMargin">
+          <number>5</number>
+         </property>
+         <property name="rightMargin">
+          <number>5</number>
+         </property>
+         <property name="bottomMargin">
+          <number>5</number>
+         </property>
+         <property name="spacing">
+          <number>5</number>
+         </property>
+         <item row="0" column="0">
+          <widget class="Value" name="mass_4">
+           <property name="text">
+            <string>0000</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+           <property name="format">
+            <string>%04.lf</string>
+           </property>
+           <property name="style" stdset="0">
+            <string notr="true">mass</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+       <widget class="QFrame" name="frame_11">
+        <property name="geometry">
+         <rect>
+          <x>609</x>
+          <y>20</y>
+          <width>246</width>
+          <height>458</height>
+         </rect>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Raised</enum>
+        </property>
+        <widget class="QToolButton" name="open_3">
+         <property name="geometry">
+          <rect>
+           <x>50</x>
+           <y>170</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="manual" stdset="0">
+          <bool>false</bool>
+         </property>
+        </widget>
+        <widget class="QGroupBox" name="cpanel_16">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>20</y>
+           <width>121</width>
+           <height>91</height>
+          </rect>
+         </property>
+         <property name="title">
+          <string>БАК ХД-1</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_36">
+          <property name="leftMargin">
+           <number>5</number>
+          </property>
+          <property name="rightMargin">
+           <number>5</number>
+          </property>
+          <property name="bottomMargin">
+           <number>5</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="QLabel" name="component_3">
+            <property name="text">
+             <string>компонент</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">component</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="Value" name="target_3">
+            <property name="text">
+             <string>000.0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="format">
+             <string>%05.1lf</string>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">target</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout_5">
+            <item>
+             <widget class="Value" name="error_4">
+              <property name="text">
+               <string>+000.0 кг</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%+06.1lf кг</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">hint</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="Value" name="q_4">
+              <property name="text">
+               <string>000.0 кг</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%05.1lf кг</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">hint</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+        <widget class="AnimatedLabel" name="dosator_3">
+         <property name="enabled">
+          <bool>true</bool>
+         </property>
+         <property name="geometry">
+          <rect>
+           <x>87</x>
+           <y>217</y>
+           <width>86</width>
+           <height>131</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/water-dosator-close-s.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/water-dosator-open-s.png</string>
+          </url>
+         </property>
+         <property name="speed">
+          <number>10</number>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="unload_3">
+         <property name="geometry">
+          <rect>
+           <x>114</x>
+           <y>278</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="toolTip">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ручное управление выгрузкой&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed,:checked
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QGroupBox" name="dosator_panel_12">
+         <property name="geometry">
+          <rect>
+           <x>75</x>
+           <y>223</y>
+           <width>111</width>
+           <height>51</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLabel
+{
+	font-size: 18pt;
+	font-weight: bold;
+}</string>
+         </property>
+         <property name="title">
+          <string>ХД</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_37">
+          <property name="leftMargin">
+           <number>5</number>
+          </property>
+          <property name="topMargin">
+           <number>5</number>
+          </property>
+          <property name="rightMargin">
+           <number>5</number>
+          </property>
+          <property name="bottomMargin">
+           <number>5</number>
+          </property>
+          <property name="spacing">
+           <number>5</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="Value" name="mass_3">
+            <property name="text">
+             <string>000.0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="format">
+             <string>%05.1lf</string>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">mass</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="AnimatedLabel" name="rain_3">
+         <property name="geometry">
+          <rect>
+           <x>115</x>
+           <y>343</y>
+           <width>32</width>
+           <height>95</height>
+          </rect>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/water-rain.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>50</number>
+         </property>
+         <property name="active">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="container_3">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>90</y>
+           <width>84</width>
+           <height>82</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/pump-on-s.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/pump-off-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>30</number>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="open_4">
+         <property name="geometry">
+          <rect>
+           <x>175</x>
+           <y>170</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="manual" stdset="0">
+          <bool>false</bool>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="container_4">
+         <property name="geometry">
+          <rect>
+           <x>145</x>
+           <y>90</y>
+           <width>84</width>
+           <height>82</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/pump-on-s.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/pump-off-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>30</number>
+         </property>
+        </widget>
+        <widget class="QGroupBox" name="cpanel_17">
+         <property name="geometry">
+          <rect>
+           <x>125</x>
+           <y>20</y>
+           <width>121</width>
+           <height>91</height>
+          </rect>
+         </property>
+         <property name="title">
+          <string>БАК ХД-2</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_38">
+          <property name="leftMargin">
+           <number>5</number>
+          </property>
+          <property name="rightMargin">
+           <number>5</number>
+          </property>
+          <property name="bottomMargin">
+           <number>5</number>
+          </property>
+          <item row="2" column="0">
+           <widget class="Value" name="target_8">
+            <property name="text">
+             <string>000.0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="format">
+             <string>%05.1lf</string>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">target</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <layout class="QHBoxLayout" name="horizontalLayout_12">
+            <item>
+             <widget class="Value" name="error_9">
+              <property name="text">
+               <string>+000.0 кг</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%+06.1lf кг</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">hint</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="Value" name="q_9">
+              <property name="text">
+               <string>000.0 кг</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%05.1lf кг</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">hint</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="component_4">
+            <property name="text">
+             <string>компонент</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="style" stdset="0">
+             <string notr="true">component</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <zorder>container_4</zorder>
+        <zorder>container_3</zorder>
+        <zorder>dosator_3</zorder>
+        <zorder>unload_3</zorder>
+        <zorder>dosator_panel_12</zorder>
+        <zorder>open_3</zorder>
+        <zorder>rain_3</zorder>
+        <zorder>cpanel_16</zorder>
+        <zorder>open_4</zorder>
+        <zorder>cpanel_17</zorder>
+       </widget>
+       <widget class="QFrame" name="frame_7">
+        <property name="geometry">
+         <rect>
+          <x>270</x>
+          <y>380</y>
+          <width>156</width>
+          <height>223</height>
+         </rect>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Raised</enum>
+        </property>
+        <widget class="QToolButton" name="open_7">
+         <property name="geometry">
+          <rect>
+           <x>36</x>
+           <y>134</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="toolTip">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ручное управление затворами&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="manual" stdset="0">
+          <bool>false</bool>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="container_7">
+         <property name="geometry">
+          <rect>
+           <x>5</x>
+           <y>71</y>
+           <width>73</width>
+           <height>126</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/fillers-container-left-close-s.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/fillers-container-left-open-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>false</bool>
+         </property>
+         <property name="speed">
+          <number>10</number>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="rain_8">
+         <property name="geometry">
+          <rect>
+           <x>40</x>
+           <y>190</y>
+           <width>30</width>
+           <height>33</height>
+          </rect>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/fillers-rain-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>50</number>
+         </property>
+         <property name="active">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="container_8">
+         <property name="geometry">
+          <rect>
+           <x>78</x>
+           <y>71</y>
+           <width>73</width>
+           <height>126</height>
+          </rect>
+         </property>
+         <property name="contextMenuPolicy">
+          <enum>Qt::CustomContextMenu</enum>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/fillers-container-right-close-s.png</string>
+          </url>
+         </property>
+         <property name="disabledUrl">
+          <url>
+           <string>qrc:/images/fillers-container-right-open-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>false</bool>
+         </property>
+         <property name="speed">
+          <number>10</number>
+         </property>
+        </widget>
+        <widget class="AnimatedLabel" name="rain_9">
+         <property name="geometry">
+          <rect>
+           <x>85</x>
+           <y>189</y>
+           <width>30</width>
+           <height>33</height>
+          </rect>
+         </property>
+         <property name="enabledUrl">
+          <url>
+           <string>qrc:/images/fillers-rain-s.png</string>
+          </url>
+         </property>
+         <property name="repeat" stdset="0">
+          <bool>true</bool>
+         </property>
+         <property name="speed">
+          <number>50</number>
+         </property>
+         <property name="active">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="vibrator_3">
+         <property name="geometry">
+          <rect>
+           <x>38</x>
+           <y>100</y>
+           <width>31</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>...</string>
+         </property>
+         <property name="icon">
+          <iconset resource="resources.qrc">
+           <normaloff>:/images/power.png</normaloff>:/images/power.png</iconset>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>24</width>
+           <height>24</height>
+          </size>
+         </property>
+         <property name="autoRepeat">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="open_8">
+         <property name="geometry">
+          <rect>
+           <x>87</x>
+           <y>134</y>
+           <width>35</width>
+           <height>35</height>
+          </rect>
+         </property>
+         <property name="toolTip">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ручное управление затворами&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed
+{
+	image: url(:/images/down.png);
+}</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="manual" stdset="0">
+          <bool>false</bool>
+         </property>
+        </widget>
+        <widget class="QToolButton" name="vibrator_4">
+         <property name="geometry">
+          <rect>
+           <x>88</x>
+           <y>100</y>
+           <width>31</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>...</string>
+         </property>
+         <property name="icon">
+          <iconset resource="resources.qrc">
+           <normaloff>:/images/power.png</normaloff>:/images/power.png</iconset>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>24</width>
+           <height>24</height>
+          </size>
+         </property>
+         <property name="autoRepeat">
+          <bool>true</bool>
+         </property>
+        </widget>
+        <zorder>container_7</zorder>
+        <zorder>rain_8</zorder>
+        <zorder>container_8</zorder>
+        <zorder>rain_9</zorder>
+        <zorder>vibrator_3</zorder>
+        <zorder>open_7</zorder>
+        <zorder>open_8</zorder>
+        <zorder>vibrator_4</zorder>
+       </widget>
+       <widget class="AnimatedLabel" name="dosator_4">
+        <property name="geometry">
+         <rect>
+          <x>35</x>
+          <y>600</y>
+          <width>392</width>
+          <height>54</height>
+         </rect>
+        </property>
+        <property name="contextMenuPolicy">
+         <enum>Qt::CustomContextMenu</enum>
+        </property>
+        <property name="enabledUrl">
+         <url>
+          <string>qrc:/images/conveyor-cw.png</string>
+         </url>
+        </property>
+        <property name="disabledUrl">
+         <url>
+          <string>qrc:/images/conveyor-off.png</string>
+         </url>
+        </property>
+        <property name="repeat" stdset="0">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QToolButton" name="unload_4">
+        <property name="geometry">
+         <rect>
+          <x>325</x>
+          <y>620</y>
+          <width>35</width>
+          <height>35</height>
+         </rect>
+        </property>
+        <property name="toolTip">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ручное включение/выключение конвейера&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QAbstractButton
+{
+	border: none;
+	image: url(:/images/stop.png);
+}
+QAbstractButton:pressed,:checked
+{
+	image: url(:/images/down.png);
+}</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>32</width>
+          <height>32</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QWidget" name="layoutWidget">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>350</y>
+          <width>218</width>
+          <height>94</height>
+         </rect>
+        </property>
+        <layout class="QHBoxLayout" name="horizontalLayout_8">
+         <property name="spacing">
+          <number>3</number>
+         </property>
+         <item>
+          <widget class="QGroupBox" name="container_panel_6">
+           <property name="maximumSize">
+            <size>
+             <width>121</width>
+             <height>16777215</height>
+            </size>
+           </property>
+           <property name="title">
+            <string>БУНКЕР-4</string>
+           </property>
+           <layout class="QGridLayout" name="gridLayout_8">
+            <property name="leftMargin">
+             <number>5</number>
+            </property>
+            <property name="rightMargin">
+             <number>5</number>
+            </property>
+            <property name="bottomMargin">
+             <number>5</number>
+            </property>
+            <item row="3" column="0">
+             <layout class="QHBoxLayout" name="horizontalLayout_6">
+              <item>
+               <widget class="Value" name="error_5">
+                <property name="text">
+                 <string>+0000 кг</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="format">
+                 <string>%+05.0lf кг</string>
+                </property>
+                <property name="style" stdset="0">
+                 <string notr="true">hint</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="Value" name="q_5">
+                <property name="text">
+                 <string>0000 кг</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="format">
+                 <string>%04.0lf кг</string>
+                </property>
+                <property name="style" stdset="0">
+                 <string notr="true">hint</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item row="2" column="0">
+             <widget class="Value" name="target_4">
+              <property name="text">
+               <string>0000</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%04.0lf</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">target</string>
+              </property>
+             </widget>
+            </item>
+            <item row="1" column="0">
+             <widget class="QLabel" name="component_5">
+              <property name="text">
+               <string>компонент</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">component</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item>
+          <widget class="QGroupBox" name="container_panel_7">
+           <property name="maximumSize">
+            <size>
+             <width>121</width>
+             <height>16777215</height>
+            </size>
+           </property>
+           <property name="title">
+            <string>БУНКЕР-3</string>
+           </property>
+           <layout class="QGridLayout" name="gridLayout_9">
+            <property name="leftMargin">
+             <number>5</number>
+            </property>
+            <property name="rightMargin">
+             <number>5</number>
+            </property>
+            <property name="bottomMargin">
+             <number>5</number>
+            </property>
+            <item row="2" column="0">
+             <widget class="Value" name="target_5">
+              <property name="text">
+               <string>0000</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%04.0lf</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">target</string>
+              </property>
+             </widget>
+            </item>
+            <item row="3" column="0">
+             <layout class="QHBoxLayout" name="horizontalLayout_7">
+              <item>
+               <widget class="Value" name="error_6">
+                <property name="text">
+                 <string>+0000 кг</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="format">
+                 <string>%+05.0lf кг</string>
+                </property>
+                <property name="style" stdset="0">
+                 <string notr="true">hint</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="Value" name="q_6">
+                <property name="text">
+                 <string>0000 кг</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="format">
+                 <string>%04.0lf кг</string>
+                </property>
+                <property name="style" stdset="0">
+                 <string notr="true">hint</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item row="1" column="0">
+             <widget class="QLabel" name="component_6">
+              <property name="text">
+               <string>компонент</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">component</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+       <widget class="QCheckBox" name="disable_1">
+        <property name="geometry">
+         <rect>
+          <x>22</x>
+          <y>330</y>
+          <width>85</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="layoutDirection">
+         <enum>Qt::RightToLeft</enum>
+        </property>
+        <property name="text">
+         <string>ЗАПРЕТ</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="disable_2">
+        <property name="geometry">
+         <rect>
+          <x>132</x>
+          <y>330</y>
+          <width>85</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="layoutDirection">
+         <enum>Qt::LeftToRight</enum>
+        </property>
+        <property name="text">
+         <string>ЗАПРЕТ</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="leave_1">
+        <property name="geometry">
+         <rect>
+          <x>863</x>
+          <y>423</y>
+          <width>111</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>ОСТАВИТЬ</string>
+        </property>
+       </widget>
+       <widget class="QDoubleSpinBox" name="amount_1">
+        <property name="geometry">
+         <rect>
+          <x>890</x>
+          <y>449</y>
+          <width>60</width>
+          <height>24</height>
+         </rect>
+        </property>
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+        <property name="buttonSymbols">
+         <enum>QAbstractSpinBox::NoButtons</enum>
+        </property>
+        <property name="suffix">
+         <string notr="true"> кг</string>
+        </property>
+        <property name="decimals">
+         <number>1</number>
+        </property>
+       </widget>
+       <widget class="QToolButton" name="keyboardMode">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>680</y>
+          <width>71</width>
+          <height>71</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>...</string>
+        </property>
+        <property name="icon">
+         <iconset resource="resources.qrc">
+          <normaloff>:/images/keyboard.png</normaloff>:/images/keyboard.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>48</width>
+          <height>48</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="AnimatedLabel" name="tconveyor_1">
+        <property name="geometry">
+         <rect>
+          <x>420</x>
+          <y>465</y>
+          <width>250</width>
+          <height>280</height>
+         </rect>
+        </property>
+        <property name="contextMenuPolicy">
+         <enum>Qt::CustomContextMenu</enum>
+        </property>
+        <property name="enabledUrl">
+         <url>
+          <string>qrc:/images/inc-conveyor-on.png</string>
+         </url>
+        </property>
+        <property name="disabledUrl">
+         <url>
+          <string>qrc:/images/inc-conveyor-off.png</string>
+         </url>
+        </property>
+        <property name="repeat" stdset="0">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QWidget" name="layoutWidget_2">
+        <property name="geometry">
+         <rect>
+          <x>230</x>
+          <y>350</y>
+          <width>230</width>
+          <height>94</height>
+         </rect>
+        </property>
+        <layout class="QHBoxLayout" name="horizontalLayout_9">
+         <property name="spacing">
+          <number>3</number>
+         </property>
+         <item>
+          <widget class="QGroupBox" name="container_panel_8">
+           <property name="maximumSize">
+            <size>
+             <width>121</width>
+             <height>16777215</height>
+            </size>
+           </property>
+           <property name="title">
+            <string>БУНКЕР-2</string>
+           </property>
+           <layout class="QGridLayout" name="gridLayout_10">
+            <property name="leftMargin">
+             <number>5</number>
+            </property>
+            <property name="rightMargin">
+             <number>5</number>
+            </property>
+            <property name="bottomMargin">
+             <number>5</number>
+            </property>
+            <item row="2" column="0">
+             <widget class="Value" name="target_6">
+              <property name="text">
+               <string>0000</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%04.0lf</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">target</string>
+              </property>
+             </widget>
+            </item>
+            <item row="3" column="0">
+             <layout class="QHBoxLayout" name="horizontalLayout_10">
+              <item>
+               <widget class="Value" name="error_7">
+                <property name="text">
+                 <string>+0000 кг</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="format">
+                 <string>%+05.0lf кг</string>
+                </property>
+                <property name="style" stdset="0">
+                 <string notr="true">hint</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="Value" name="q_7">
+                <property name="text">
+                 <string>0000 кг</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="format">
+                 <string>%04.0lf кг</string>
+                </property>
+                <property name="style" stdset="0">
+                 <string notr="true">hint</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item row="1" column="0">
+             <widget class="QLabel" name="component_7">
+              <property name="text">
+               <string>компонент</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">component</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item>
+          <widget class="QGroupBox" name="container_panel_9">
+           <property name="maximumSize">
+            <size>
+             <width>121</width>
+             <height>16777215</height>
+            </size>
+           </property>
+           <property name="title">
+            <string>БУНКЕР-1</string>
+           </property>
+           <layout class="QGridLayout" name="gridLayout_12">
+            <property name="leftMargin">
+             <number>5</number>
+            </property>
+            <property name="rightMargin">
+             <number>5</number>
+            </property>
+            <property name="bottomMargin">
+             <number>5</number>
+            </property>
+            <item row="1" column="0">
+             <widget class="Value" name="target_7">
+              <property name="text">
+               <string>0000</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="format">
+               <string>%04.0lf</string>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">target</string>
+              </property>
+             </widget>
+            </item>
+            <item row="2" column="0">
+             <layout class="QHBoxLayout" name="horizontalLayout_11">
+              <item>
+               <widget class="Value" name="error_8">
+                <property name="text">
+                 <string>+0000 кг</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="format">
+                 <string>%+05.0lf кг</string>
+                </property>
+                <property name="style" stdset="0">
+                 <string notr="true">hint</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="Value" name="q_8">
+                <property name="text">
+                 <string>0000 кг</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="format">
+                 <string>%04.0lf кг</string>
+                </property>
+                <property name="style" stdset="0">
+                 <string notr="true">hint</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item row="0" column="0">
+             <widget class="QLabel" name="component_8">
+              <property name="text">
+               <string>компонент</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+              <property name="style" stdset="0">
+               <string notr="true">component</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+       <widget class="QCheckBox" name="disable_4">
+        <property name="geometry">
+         <rect>
+          <x>362</x>
+          <y>330</y>
+          <width>85</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="layoutDirection">
+         <enum>Qt::LeftToRight</enum>
+        </property>
+        <property name="text">
+         <string>ЗАПРЕТ</string>
+        </property>
+       </widget>
+       <widget class="QCheckBox" name="disable_3">
+        <property name="geometry">
+         <rect>
+          <x>244</x>
+          <y>330</y>
+          <width>85</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="layoutDirection">
+         <enum>Qt::RightToLeft</enum>
+        </property>
+        <property name="text">
+         <string>ЗАПРЕТ</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_6">
+        <property name="geometry">
+         <rect>
+          <x>506</x>
+          <y>5</y>
+          <width>82</width>
+          <height>27</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>ПОЛНЫЙ</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+        <property name="style" stdset="0">
+         <string notr="true">hlevel</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_7">
+        <property name="geometry">
+         <rect>
+          <x>518</x>
+          <y>13</y>
+          <width>82</width>
+          <height>27</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>ПУСТОЙ</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+        <property name="style" stdset="0">
+         <string notr="true">llevel</string>
+        </property>
+       </widget>
+       <widget class="QGroupBox" name="groupBox">
+        <property name="geometry">
+         <rect>
+          <x>445</x>
+          <y>550</y>
+          <width>198</width>
+          <height>110</height>
+         </rect>
+        </property>
+        <property name="title">
+         <string>ТРАНСПОРТ</string>
+        </property>
+        <property name="style" stdset="0">
+         <string notr="true">dark</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_2">
+         <item row="0" column="0">
+          <widget class="QLabel" name="label_8">
+           <property name="text">
+            <string>T&lt;sub&gt;останова&lt;/sub&gt;</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QSpinBox" name="autoStopT_1">
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+           <property name="buttonSymbols">
+            <enum>QAbstractSpinBox::NoButtons</enum>
+           </property>
+           <property name="suffix">
+            <string> сек</string>
+           </property>
+           <property name="maximum">
+            <number>300</number>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0" colspan="2">
+          <widget class="QCommandLinkButton" name="tconveyor_on_1">
+           <property name="text">
+            <string>Включить</string>
+           </property>
+           <property name="icon">
+            <iconset resource="resources.qrc">
+             <normaloff>:/images/power.png</normaloff>:/images/power.png</iconset>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="description">
+            <string>наклонный конвейер</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+       <widget class="QLabel" name="pressureLow_2">
+        <property name="geometry">
+         <rect>
+          <x>149</x>
+          <y>686</y>
+          <width>175</width>
+          <height>53</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Arial Narrow</family>
+          <pointsize>20</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="text">
+         <string>ПЕРЕБОР</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="style" stdset="0">
+         <string notr="true">llevel</string>
+        </property>
+       </widget>
+       <widget class="QToolButton" name="toolButton">
+        <property name="geometry">
+         <rect>
+          <x>332</x>
+          <y>695</y>
+          <width>29</width>
+          <height>29</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>...</string>
+        </property>
+        <property name="icon">
+         <iconset resource="resources.qrc">
+          <normaloff>:/images/clear.png</normaloff>:/images/clear.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>24</width>
+          <height>24</height>
+         </size>
+        </property>
+       </widget>
+       <zorder>tconveyor_1</zorder>
+       <zorder>frame_7</zorder>
+       <zorder>frame_6</zorder>
+       <zorder>dosator_4</zorder>
+       <zorder>frame_3</zorder>
+       <zorder>trend</zorder>
+       <zorder>frame_10</zorder>
+       <zorder>dosator_panel_9</zorder>
+       <zorder>frame_11</zorder>
+       <zorder>frame</zorder>
+       <zorder>unload_4</zorder>
+       <zorder>layoutWidget</zorder>
+       <zorder>disable_1</zorder>
+       <zorder>disable_2</zorder>
+       <zorder>leave_1</zorder>
+       <zorder>amount_1</zorder>
+       <zorder>keyboardMode</zorder>
+       <zorder>layoutWidget_2</zorder>
+       <zorder>disable_4</zorder>
+       <zorder>disable_3</zorder>
+       <zorder>label_6</zorder>
+       <zorder>label_7</zorder>
+       <zorder>groupBox</zorder>
+       <zorder>pressureLow_2</zorder>
+       <zorder>toolButton</zorder>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+   <widget class="QWidget" name="layoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>100</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <layout class="QHBoxLayout" name="horizontalLayout_3"/>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1002</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QToolBar" name="toolBar">
+   <property name="minimumSize">
+    <size>
+     <width>0</width>
+     <height>0</height>
+    </size>
+   </property>
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <property name="movable">
+    <bool>false</bool>
+   </property>
+   <property name="toolButtonStyle">
+    <enum>Qt::ToolButtonTextUnderIcon</enum>
+   </property>
+   <property name="floatable">
+    <bool>false</bool>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>Value</class>
+   <extends>QLabel</extends>
+   <header>Value.h</header>
+  </customwidget>
+  <customwidget>
+   <class>Status</class>
+   <extends>QLabel</extends>
+   <header>Status.h</header>
+  </customwidget>
+  <customwidget>
+   <class>AnimatedLabel</class>
+   <extends>QLabel</extends>
+   <header>AnimatedLabel.h</header>
+  </customwidget>
+  <customwidget>
+   <class>RTTrendWidget</class>
+   <extends>QFrame</extends>
+   <header>RTTrendWidget.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <tabstops>
+  <tabstop>unload_1</tabstop>
+  <tabstop>open_1</tabstop>
+ </tabstops>
+ <resources>
+  <include location="resources.qrc"/>
+ </resources>
+ <connections/>
+ <slots>
+  <slot>about()</slot>
+ </slots>
+</ui>
