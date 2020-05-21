@@ -1,5 +1,7 @@
 <RCC>
   <qresource prefix="/images">
+    <file alias="left-valve-closing.mng">../../TEMPLATE-ADDON/images/left-valve-closing.mng</file>
+    <file alias="left-valve-opening.mng">../../TEMPLATE-ADDON/images/left-valve-opening.mng</file>
     <file alias="keyboard.png">../../TEMPLATE-ADDON/images/keyboard.png</file>
     <file alias="pump.mng">../../TEMPLATE-ADDON/images/pump.mng</file>
     <file alias="left-valve.mng">../../TEMPLATE-ADDON/images/left-valve.mng</file>

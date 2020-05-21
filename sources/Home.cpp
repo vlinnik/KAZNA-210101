@@ -67,9 +67,7 @@ void CHome::keyPressEvent(QKeyEvent *event)
 	{
 		//управление загрузкой
 		{
-			QAbstractButton* buttons[]={open_1,open_2,open_3,open_4,open_5,open_6,open_7,
-				open_8,vibrator_1,vibrator_2,vibrator_3,vibrator_4
-			};
+			QAbstractButton* buttons[]={open_1,open_2,open_3,open_4,open_5,open_6,vibrator_1,vibrator_2,vibrator_3};
 			quint32 keys[]={81,87,69,82,84,89,85,73,79,80};
 			quint32 ru_keys[]={1049,1062,1059,1050,1045,1053,1043,1064,1065,1047};
 			int max = qMin(sizeof(keys)/sizeof(keys[0]),sizeof(buttons)/sizeof(buttons[0]));
@@ -106,9 +104,7 @@ void CHome::keyReleaseEvent(QKeyEvent *event)
 	if(keyboardMode->isChecked())
 	{
 		//управление загрузкой
-		QAbstractButton* buttons[]={open_1,open_2,open_3,open_4,open_5,open_6,open_7,
-			open_8,vibrator_1,vibrator_2,vibrator_3,vibrator_4
-		};
+		QAbstractButton* buttons[]={open_1,open_2,open_3,open_4,open_5,open_6,vibrator_1,vibrator_2,vibrator_3};
 		quint32 keys[]={81,87,69,82,84,89,85,73,79,80};
 		quint32 ru_keys[]={1049,1062,1059,1050,1045,1053,1043,1064,1065,1047};
 		int max = qMin(sizeof(keys)/sizeof(keys[0]),sizeof(buttons)/sizeof(buttons[0]));
@@ -179,7 +175,7 @@ void CHome::loadingDefaults(bool active)
 
 void CHome::changed()
 {
-	QLabel* components[]={component_1,component_2,component_3,component_4,component_8,component_7,component_6,component_5};
+	QLabel* components[]={component_1,component_2,component_3,component_4,component_5,component_6};
 	QList<Container*> containers=concrete6->containers();
 	for(int i=0;i<qMin(containers.size(),(int)(sizeof(components)/sizeof(QLabel*)));i++)
 	{
@@ -202,7 +198,7 @@ void CHome::setupMixersContextMenu()
 void CHome::setupContainersContextMenu()
 {
 	QSignalMapper* containersContextMenu = new QSignalMapper(this);
-	QWidget* containers[]={container_1,container_2,container_3,container_4,container_8,container_7,container_6,container_5};
+	QWidget* containers[]={container_1,container_2,container_3,container_4,container_5,container_6};
 							
 	for(int i=0;i<sizeof(containers)/sizeof(containers[0]);i++)
 	{

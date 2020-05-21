@@ -145,7 +145,7 @@ QCheckBox:unchecked
       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Автоматическая работа вибратора бункера инертных №3&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
      </property>
      <property name="text">
-      <string>Вибратор-4</string>
+      <string>Вибратор-ДЦ</string>
      </property>
     </widget>
    </item>
