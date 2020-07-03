@@ -143,7 +143,7 @@ void CHome::onSave()
 }
 void CHome::onManualToggle(bool manual)
 {
-    QAbstractButton* buttons[]={unload_1,unload_2,unload_3,unload_4,mixer_open_1};
+    QAbstractButton* buttons[]={unload_1,unload_2,unload_3,unload_4,mixer_open_1,pushButton_3};
     
     if(!manual)
         for(int i=0;i<sizeof(buttons)/sizeof(buttons[0]);i++)
@@ -175,7 +175,7 @@ void CHome::loadingDefaults(bool active)
 
 void CHome::changed()
 {
-	QLabel* components[]={component_1,component_2,component_3,component_4,component_5,component_6};
+	QLabel* components[]={component_1,component_2,component_3,component_5,component_6,component_7,component_8,component_4};
 	QList<Container*> containers=concrete6->containers();
 	for(int i=0;i<qMin(containers.size(),(int)(sizeof(components)/sizeof(QLabel*)));i++)
 	{
@@ -198,7 +198,7 @@ void CHome::setupMixersContextMenu()
 void CHome::setupContainersContextMenu()
 {
 	QSignalMapper* containersContextMenu = new QSignalMapper(this);
-	QWidget* containers[]={container_1,container_2,container_3,container_4,container_5,container_6};
+	QWidget* containers[]={container_1,container_2,container_3,container_5,container_6,container_7,container_8,container_4};
 							
 	for(int i=0;i<sizeof(containers)/sizeof(containers[0]);i++)
 	{

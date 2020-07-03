@@ -1,5 +1,6 @@
 <RCC>
   <qresource prefix="/images">
+    <file alias="feeder-cw.mng">../../TEMPLATE-ADDON/images/feeder-cw.mng</file>
     <file alias="left-valve-closing.mng">../../TEMPLATE-ADDON/images/left-valve-closing.mng</file>
     <file alias="left-valve-opening.mng">../../TEMPLATE-ADDON/images/left-valve-opening.mng</file>
     <file alias="keyboard.png">../../TEMPLATE-ADDON/images/keyboard.png</file>
