@@ -3166,6 +3166,29 @@ QLabel:enabled
          </item>
         </layout>
        </widget>
+       <widget class="QToolButton" name="bell_1">
+        <property name="geometry">
+         <rect>
+          <x>1146</x>
+          <y>518</y>
+          <width>37</width>
+          <height>37</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>...</string>
+        </property>
+        <property name="icon">
+         <iconset resource="resources.qrc">
+          <normaloff>:/images/bell.png</normaloff>:/images/bell.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>32</width>
+          <height>32</height>
+         </size>
+        </property>
+       </widget>
        <zorder>frame_8</zorder>
        <zorder>widget</zorder>
        <zorder>tconveyor_1</zorder>
@@ -3190,6 +3213,7 @@ QLabel:enabled
        <zorder>container_panel_9</zorder>
        <zorder>container_panel_10</zorder>
        <zorder>groupBox_3</zorder>
+       <zorder>bell_1</zorder>
       </widget>
      </widget>
     </item>
