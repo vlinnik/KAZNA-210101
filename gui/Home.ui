@@ -3189,6 +3189,59 @@ QLabel:enabled
          </size>
         </property>
        </widget>
+       <widget class="QGroupBox" name="groupBox_4">
+        <property name="geometry">
+         <rect>
+          <x>681</x>
+          <y>661</y>
+          <width>161</width>
+          <height>131</height>
+         </rect>
+        </property>
+        <property name="title">
+         <string>УСТАНОВКИ</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+        <property name="checked">
+         <bool>false</bool>
+        </property>
+        <property name="style" stdset="0">
+         <string notr="true">dark</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_5">
+         <property name="topMargin">
+          <number>24</number>
+         </property>
+         <item row="0" column="0">
+          <widget class="QToolButton" name="set_empty">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="text">
+            <string>ПУСТОЙ</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="0">
+          <widget class="QToolButton" name="set_not_empty">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="text">
+            <string>НЕ ПУСТОЙ</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
        <zorder>frame_8</zorder>
        <zorder>widget</zorder>
        <zorder>tconveyor_1</zorder>
@@ -3214,6 +3267,7 @@ QLabel:enabled
        <zorder>container_panel_10</zorder>
        <zorder>groupBox_3</zorder>
        <zorder>bell_1</zorder>
+       <zorder>groupBox_4</zorder>
       </widget>
      </widget>
     </item>
