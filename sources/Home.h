@@ -34,6 +34,7 @@ protected Q_SLOTS:
 protected:
 	virtual void	keyPressEvent(QKeyEvent* event);
 	virtual void	keyReleaseEvent(QKeyEvent* event);
+	virtual void	closeEvent(QCloseEvent* event);
 };
 
 extern CHome*	Home;

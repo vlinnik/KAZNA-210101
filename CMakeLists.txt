@@ -1,19 +1,8 @@
 cmake_minimum_required( VERSION 2.6 )
 project(gui)
 
-#set(CMAKE_AUTORCC ON)
-#set(CMAKE_AUTOUIC ON)
-#set(CMAKE_AUTOMOC ON)
-set(CMAKE_INCLUDE_CURRENT_DIR ON)
-
-#set(CMAKE_AUTOUIC_SEARCH_PATHS gui)
-
 set(CMAKE_BUILD_TYPE Release)
 find_package( Qt4 REQUIRED COMPONENTS QtCore QtGui QtSql)
-#find_package(Qt5Core)
-#find_package(Qt5Widgets)
-#find_package(Qt5Network)
-#find_package(Qt5Sql)
 
 include( ${QT_USE_FILE} )
 
@@ -60,7 +49,6 @@ add_custom_command(TARGET ${PROJECT_NAME} POST_BUILD COMMAND rcc -binary -o reso
 target_link_libraries ( ${PROJECT_NAME} ${LIBS})
 install(TARGETS ${PROJECT_NAME} DESTINATION ${PROJECT_SOURCE_DIR})
 install(FILES ${PROJECT_BINARY_DIR}/resources.rcc DESTINATION ${PROJECT_SOURCE_DIR})
-#qt5_use_modules(${PROJECT_NAME} Core Widgets Network Sql Qml)
 
 IF( ${CMAKE_SYSTEM_NAME} MATCHES "Darwin" )
 	set_target_properties( ${PROJECT_NAME} PROPERTIES LINK_FLAGS "-undefined dynamic_lookup")

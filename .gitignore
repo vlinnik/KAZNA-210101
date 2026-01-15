@@ -1,0 +1,12 @@
+._*
+*.rcc
+release/sources
+release/CMakeFiles
+release/*.cmake
+release/*.txt
+release/ui_*
+release/postinst
+release/*.so
+release/Makefile
+release/deps
+interface

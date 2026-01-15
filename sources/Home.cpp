@@ -47,6 +47,9 @@ CHome::CHome(QWidget* parent):QMainWindow(parent)
 	toolBar->addWidget(Extensions);
 	
 	connect(keyboardMode,SIGNAL(toggled(bool)),SLOT(onKeyboardMode(bool)));
+
+	QSettings settings(ORG,APP);
+	restoreGeometry(settings.value("geometry",saveGeometry()).toByteArray());
 }
 CHome::~CHome()
 {
@@ -67,7 +70,7 @@ void CHome::keyPressEvent(QKeyEvent *event)
 	{
 		//управление загрузкой
 		{
-			QAbstractButton* buttons[]={open_1,open_2,open_3,open_4,open_5,open_6,vibrator_1,vibrator_2,vibrator_3};
+			QAbstractButton* buttons[]={};
 			quint32 keys[]={81,87,69,82,84,89,85,73,79,80};
 			quint32 ru_keys[]={1049,1062,1059,1050,1045,1053,1043,1064,1065,1047};
 			int max = qMin(sizeof(keys)/sizeof(keys[0]),sizeof(buttons)/sizeof(buttons[0]));
@@ -83,7 +86,7 @@ void CHome::keyPressEvent(QKeyEvent *event)
 		}
 		//управление выгрузкой и смесителем
 		{
-			QAbstractButton* buttons[]={unload_1,unload_2,unload_3,unload_4,mixer_open_1};
+			QAbstractButton* buttons[]={};
 			quint32 keys[]={65,83,68,70,71,72,74,75,76,59,39,92};
 			quint32 ru_keys[]={1060,1067,1042,1040,1055,1056,1054,1051,1044,1046,1069,1025};
 
@@ -104,7 +107,7 @@ void CHome::keyReleaseEvent(QKeyEvent *event)
 	if(keyboardMode->isChecked())
 	{
 		//управление загрузкой
-		QAbstractButton* buttons[]={open_1,open_2,open_3,open_4,open_5,open_6,vibrator_1,vibrator_2,vibrator_3};
+		QAbstractButton* buttons[]={};
 		quint32 keys[]={81,87,69,82,84,89,85,73,79,80};
 		quint32 ru_keys[]={1049,1062,1059,1050,1045,1053,1043,1064,1065,1047};
 		int max = qMin(sizeof(keys)/sizeof(keys[0]),sizeof(buttons)/sizeof(buttons[0]));
@@ -120,6 +123,14 @@ void CHome::keyReleaseEvent(QKeyEvent *event)
 	}
 
 	QMainWindow::keyReleaseEvent(event);
+}
+
+void CHome::closeEvent(QCloseEvent* event) 
+{
+	QSettings settings(ORG,APP);
+	settings.setValue("geometry",saveGeometry());
+
+	qApp->quit();
 }
 
 void CHome::about()
@@ -143,7 +154,7 @@ void CHome::onSave()
 }
 void CHome::onManualToggle(bool manual)
 {
-    QAbstractButton* buttons[]={unload_1,unload_2,unload_3,unload_4,mixer_open_1,pushButton_3};
+    QAbstractButton* buttons[]={};
     
     if(!manual)
         for(int i=0;i<sizeof(buttons)/sizeof(buttons[0]);i++)
@@ -175,7 +186,7 @@ void CHome::loadingDefaults(bool active)
 
 void CHome::changed()
 {
-	QLabel* components[]={component_1,component_2,component_3,component_5,component_6,component_7,component_8,component_4};
+	QLabel* components[]={component_1,component_2,component_3,component_4,component_5,component_6,component_7};
 	QList<Container*> containers=concrete6->containers();
 	for(int i=0;i<qMin(containers.size(),(int)(sizeof(components)/sizeof(QLabel*)));i++)
 	{
@@ -198,7 +209,7 @@ void CHome::setupMixersContextMenu()
 void CHome::setupContainersContextMenu()
 {
 	QSignalMapper* containersContextMenu = new QSignalMapper(this);
-	QWidget* containers[]={container_1,container_2,container_3,container_5,container_6,container_7,container_8,container_4};
+	QWidget* containers[]={container_1,container_2,container_3,container_4,container_5,container_6,container_7};
 							
 	for(int i=0;i<sizeof(containers)/sizeof(containers[0]);i++)
 	{
@@ -210,7 +221,7 @@ void CHome::setupContainersContextMenu()
 void CHome::setupDosatorsContextMenu()
 {
 	QSignalMapper* dosatorsContextMenu = new QSignalMapper(this);
-	QWidget* dosators[]={dosator_1,dosator_2,dosator_3,dosator_4};
+	QWidget* dosators[]={dosator_1,dosator_2,dosator_3};
 	for(int i=0;i<sizeof(dosators)/sizeof(dosators[0]);i++)
 	{
 		dosatorsContextMenu->setMapping(dosators[i],i);
